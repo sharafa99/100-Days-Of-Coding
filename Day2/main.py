@@ -8,6 +8,6 @@ valueOfPercentageTip = (percentageTip / 100) * bill
 
 totalBill = bill + valueOfPercentageTip
 
-PayPerEach = round((totalBill / numberOfPeople), 2)
+PayPerEach = totalBill / numberOfPeople
 
-print(f"Each person should pay: {PayPerEach}")
+print(f"Each person should pay: {PayPerEach: .2f}")
